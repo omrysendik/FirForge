@@ -1,50 +1,23 @@
-# Welcome to your Fastshot app
+# Welcome to your FitForge app
 
-This is an [Expo](https://expo.dev) project created with [Fastshot](https://fastshot.ai), an AI-powered mobile development platform that helps you build React Native apps faster.
+FitForge is a comprehensive strength training mobile app designed for strength athletes, bodybuilders, powerlifters, and fitness enthusiasts of all levels.
 
-## Running locally:
+What it does:
 
-1. Install dependencies
+🏋️ Workout Planning — Build custom training programs with multiple workout days. Choose from 7+ ready-made programs including Starting Strength 5×5, Wendler 5/3/1, Push/Pull/Legs, PHUL, GZCLP, Arnold Split, and a Powerlifting Peaking Block — or create your own from scratch.
 
-   ```bash
-   bun install
-   ```
+📋 Exercise Library — Browse 1,400+ exercises with muscle group tags, equipment requirements, difficulty levels, and step-by-step instructions. Filter by muscle group, equipment, or difficulty. Add custom exercises too.
 
-2. Start the app
+⏱️ Active Workout Logger — Log your workouts in real time with a built-in rest timer, previous session weights shown as reference, RPE tracking, superset support, and automatic PR detection.
 
-   ```bash
-   npx expo start
-   ```
+📈 Progressive Overload Tracking — The app automatically suggests weights based on your last session and calculates estimated 1RM using the Epley formula to track your strength progress over time.
 
-## Need help?
+📊 Analytics — Visualize your progress with volume charts (weekly/monthly/yearly), strength trend lines per exercise, a workout frequency heatmap, and a muscle group heatmap showing which muscles you've trained.
 
-Have questions or want to iterate on your app? Head back to [Fastshot](https://fastshot.ai) to continue chatting with our AI agents. They can help you:
+🏆 Personal Records — Automatically detects and logs new PRs during workouts, highlighted in gold.
 
-- Add new features and screens
-- Debug issues and fix bugs
-- Refactor and improve your code
-- Integrate APIs and third-party libraries
+👤 Profile & Settings — Set your body stats, training goals, switch between kg/lbs, toggle dark/light theme, and export your data as JSON.
 
-## Learn more
+🤝 Community — Share workout summaries, view a community feed, and participate in weekly challenges.
 
-To learn more about developing your project, check out these resources:
-
-### Fastshot Resources
-- [Fastshot Platform](https://fastshot.ai): Build and iterate on your mobile apps with AI assistance
-- [Fastshot Documentation](https://fastshot.ai/docs): Learn how to make the most of AI-powered development
-- [Fastshot Community](https://fastshot.ai/community): Connect with other developers building with Fastshot
-
-### Expo Resources
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers building the future of mobile development with AI:
-
-- **[Fastshot Discord](https://fastshot.ai/discord)**: Get help, share your projects, and connect with other Fastshot users
-- **[Fastshot on GitHub](https://github.com/fastshot-ai)**: Contribute to our open source tools and integrations
-
-You can also join the broader Expo community:
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+All data is stored locally on your device — no account or internet connection required.
